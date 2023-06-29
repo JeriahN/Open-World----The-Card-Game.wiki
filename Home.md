@@ -110,7 +110,8 @@ The `rarity` is how rare the card is, how often it will spawn or how often it is
 
 `Type`: World
 
-![Screenshot 2023-06-29 at 12.38.07 PM.png](Screenshot_2023-06-29_at_12.38.07_PM.png)
+![Screenshot 2023-06-29 at 12.38.07 PM.png](https://raw.githubusercontent.com/JeriahN/Open-World----The-Card-Game/main/Images/UI/Screenshot_2023-06-29_at_12.38.07_PM.png)
+
 
 ### Type
 
